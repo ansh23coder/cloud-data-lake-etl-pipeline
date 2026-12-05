@@ -1,0 +1,27 @@
+order_id,customer_id,product,quantity,unit_price,order_date,region,status
+1001,C001,Laptop,1,55000,2025-01-05,North,completed
+1002,C002,Mouse,2,650,2025-01-06,West,completed
+1003,C003,Keyboard,1,1200,2025-01-08,South,shipped
+1004,C004,Monitor,2,9500,2025-01-10,East,completed
+1005,C005,Headphones,1,2200,2025-01-12,North,completed
+1006,C006,Webcam,1,1800,2025-01-15,West,pending
+1007,C007,Laptop,1,62000,2025-02-02,South,completed
+1008,C008,Mouse,3,600,2025-02-04,East,shipped
+1009,C009,Keyboard,2,1400,2025-02-09,North,completed
+1010,C010,Monitor,1,10500,2025-02-11,West,completed
+1011,C011,Headphones,2,2100,2025-02-14,South,completed
+1012,C012,Webcam,2,1750,2025-02-20,East,cancelled
+1013,C013,Laptop,1,58000,2025-03-01,East,completed
+1014,C014,Mouse,1,700,2025-03-03,North,completed
+1015,C015,Keyboard,1,1350,2025-03-07,West,shipped
+1016,C016,Monitor,2,9900,2025-03-12,South,completed
+1017,C017,Headphones,1,2300,2025-03-15,East,completed
+1018,C018,Webcam,1,1900,2025-03-18,North,pending
+1019,C019,Mouse,2,650,2025-03-20,West,completed
+1020,C020,Keyboard,1,1250,2025-03-22,South,completed
+,D021,USB Hub,1,800,2025-03-24,North,completed
+1022,C022,USB Hub,0,800,2025-03-25,East,completed
+1023,C023,USB Hub,1,-50,2025-03-26,West,completed
+1024,C024,USB Hub,1,800,,South,completed
+1025,C025,USB Hub,1,800,2025-03-28,East,completed
+1025,C025,USB Hub,1,800,2025-03-28,East,completed
