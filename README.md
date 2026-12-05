@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cloud Data Lake ETL and Analytics Pipeline
 
 A portfolio project demonstrating a batch data lake pipeline with **Amazon S3, AWS Glue, PySpark, AWS Glue Data Catalog, and Amazon Athena**.
@@ -184,3 +185,6 @@ If you have only run the code locally or studied the deployment steps, do not cl
 ## Cost and cleanup
 
 AWS Glue, S3 storage, Athena scans, and CloudWatch logs may incur charges. Use a small dataset, check current pricing for your Region, and delete the job, crawler, catalog resources, and S3 objects when finished.
+=======
+# cloud-data-lake-etl-pipeline
+>>>>>>> 02fd81dcdea86ad991c39088e15abe7c7a3931dd
